@@ -1,6 +1,6 @@
 {
   "name": "HP Tools",
-  "description": "Lookup HP devices to solve various user problems:  Connectivity, disassembly, Specifications, spares and also fix Khoros spoilers",
+  "description": "Lookup HP devices to solve various user problems:  Connectivity, disassembly, Specifications, spares",
   "version": "1.0",
   "manifest_version": 3,
   "permissions": [ "contextMenus", "storage", "clipboardRead", "clipboardWrite", "activeTab", "scripting", "tabs" ],
