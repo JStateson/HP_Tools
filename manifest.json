@@ -1,7 +1,7 @@
 {
-  "name": "HP Search",
+  "name": "HP Tools",
   "description": "Lookup HP devices to solve various user problems:  Connectivity, disassembly, Specifications, spares and also fix Khoros spoilers",
-  "version": "2.0",
+  "version": "1.0",
   "manifest_version": 3,
   "permissions": [ "contextMenus", "storage", "clipboardRead", "clipboardWrite", "activeTab", "scripting", "tabs" ],
   "background": {
@@ -21,18 +21,6 @@
     }
   ],
   "host_permissions": [
-    "https://virtualagent.hpcloud.hp.com/*",
     "https://d34z73bbtpzgej.cloudfront.net/*"
-  ],
-  "content_scripts": [
-    {
-      "matches": [
-        "https://virtualagent.hpcloud.hp.com/*"
-      ],
-      "js": [
-        "content.js"
-      ],
-      "run_at": "document_start"
-    }
   ]
 }

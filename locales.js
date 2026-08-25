@@ -10,6 +10,7 @@ export const tldLocales = {
   OEM: 'Part# memory finder',
   KB: 'HP KB lookup',
   EB: 'eBay+surf-SNlookup',
+  CR: 'Cloud Recovery',
   APrt: 'Printer NewWindow',
   AAio: 'AIO-Note NewWindow',
   APc: 'PC NewWindow',
