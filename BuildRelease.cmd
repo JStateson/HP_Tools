@@ -8,5 +8,5 @@ mkdir "%OUT%"
 
 robocopy "%SRC%" "%OUT%" *.js *.json *.html *.png *.md /NJH /NJS /NFL /NDL
 
-tar -a -c -f "%SRC%\HP_Tools.zip" -C "%OUT%" .
+tar -z -cf "%SRC%\HP_Tools.tar" -C "%OUT%" .
 rmdir /s /q "%OUT%"
