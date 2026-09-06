@@ -83,7 +83,7 @@ const hpCountryTable = [
     ["#ACY", "Sweden", "Sweden (English)"],
     ["#AK8", "Sweden", "Sweden (Finnish)"],
     ["#ABT", "Hebrew", "Hebrew"],
-    ["#ABU", "UK", "UK (English)"],
+    ["#ABU", "United Kingdom", "UK (English)"],
     ["#ABV", "Arabia", "Arabia (English)"],
     ["#UUG", "Belgium", "Belgium (French)"],
     ["#ABW", "Belgium", "Belgium (Flemish)"],
