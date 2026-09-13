@@ -660,7 +660,8 @@ chrome.contextMenus.onClicked.addListener(async (item, tab) => {
             if (location === null) {
                 //may have the full product id
                 if (!/^[A-Za-z0-9]{7}#[A-Za-z0-9]{3}$/.test(productId)) {
-                    return;
+                    console.log("HP_Tools: CR location is null and productId is not valid:", productId);
+                    //return;
                 }                
             }
             else {
@@ -685,7 +686,7 @@ chrome.contextMenus.onClicked.addListener(async (item, tab) => {
             const parenthesized = productId.match(/\(([A-Za-z0-9]{7})\)/);
 
             if (parenthesized) {
-                if (result.matches.length > 0) {
+                if (result?.matches?.length > 0) {
                     productId = parenthesized[1] + result.matches[0][0];
                 }
                 else 
@@ -707,6 +708,7 @@ chrome.contextMenus.onClicked.addListener(async (item, tab) => {
                     }
                 }
             }
+            console.log("HP_Tools: CR productId:", productId);
             if (productId === "")
                 return;
 
