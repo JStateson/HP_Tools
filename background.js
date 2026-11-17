@@ -82,7 +82,7 @@ const hpCountryTable = [
     ["#ABS", "Sweden", "Sweden (Swedish)"],
     ["#ACY", "Sweden", "Sweden (English)"],
     ["#AK8", "Sweden", "Sweden (Finnish)"],
-    ["#ABT", "Hebrew", "Hebrew"],
+    ["#ABT", "Israel", "Hebrew"],
     ["#ABU", "United Kingdom", "UK (English)"],
     ["#ABV", "Arabia", "Arabia (English)"],
     ["#UUG", "Belgium", "Belgium (French)"],
@@ -101,7 +101,7 @@ const hpCountryTable = [
     ["#AKD", "Poland", "Poland"],
     ["#AKE", "Romania", "Romania Romanian"],
     ["#AKG", "Eastern Europe", "Eastern Europe"],
-    ["#AKJ", "Hebrew", "Hebrew (English)"],
+    ["#AKJ", "Israel", "English"],
     ["#AKL", "Thailand", "Thailand"],
     ["#AKN", "Slovenia", "Slovenia"],
     ["#AKQ", "Serbia", "Serbia Serbian"],
@@ -390,6 +390,7 @@ function RemoveCommonItems(strIn)
     s = MyReplace(s, t, " hp ");
     s = MyReplace(s, t, " pc ");
     s = MyReplace(s, t, " aio ");
+    s = MyReplace(s, t, " laptop: ");
     s = MyReplace(s, t, " laptop ");
     s = MyReplace(s, t, " notebook ");
     s = MyReplace(s, t, " printer ");
